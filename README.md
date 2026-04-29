@@ -17,7 +17,7 @@ Given a hat containing balls of different colors in specified quantities, determ
 2. Balls are drawn randomly **without replacement**.
 3. The experiment is repeated multiple times using deep copies of the hat.
 4. Each experiment is checked against the required condition.
-5. Probability is calculated using:
+5. Probability is calculated using
 
 
 This approach ensures accuracy through repeated simulations.
